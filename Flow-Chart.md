@@ -3,13 +3,13 @@
 ![BINGOFlowChart](https://ifh.cc/g/nZZ0kH.jpg)
 
 ### Client-Side Storyboard flow chart[DYNAMIC]
-![ezgif com-resize](https://user-images.githubusercontent.com/48914716/89759821-fcd03d80-db25-11ea-9ae0-4551a06b0607.gif)
+![ezgif com-resize]()
 
 ### Client-Side Camera, FriendList flow chart[DYNAMIC]
-![camera_list_flow](https://user-images.githubusercontent.com/58412533/89811239-53b33280-db79-11ea-859f-555b11ba8f85.gif)
+![camera_list_flow]()
 
 ### Server-Side flow chart[DYNAMIC]
-![ezgif com-resize (1)](https://user-images.githubusercontent.com/48914716/89760007-56d10300-db26-11ea-922a-91d1eb72a4ad.gif)
+![ezgif com-resize (1)]()
 
 ### Server-Side Photo upload flow chart[DYNAMIC]
-![back_camera](https://user-images.githubusercontent.com/58412533/89811987-6843fa80-db7a-11ea-9233-62b9a1169bfd.gif)
+![back_camera]()
