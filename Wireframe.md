@@ -3,7 +3,8 @@
 ![WireFrame_01](https://ifh.cc/g/1H7esy.png)
 ## 리스트페이지, 콘텐츠페이지
 ![WireFrame_02](https://ifh.cc/g/LFvYSF.png)
-![WireFrame_03](https://user-images.githubusercontent.com/58412533/87508782-1909c780-c6ab-11ea-9f31-54ae60745437.png)
+## 마이페이지, 결제페이지
+![WireFrame_03](https://ifh.cc/g/e7mdxs.png)
 ![WireFrame_04](https://user-images.githubusercontent.com/58412533/87508784-19a25e00-c6ab-11ea-84ee-0e676dce374d.png)
 ![WireFrame_05](https://user-images.githubusercontent.com/58412533/87508787-1a3af480-c6ab-11ea-8594-1d8fb4d0cc79.png)
 ![WireFrame_06](https://user-images.githubusercontent.com/58412533/87614754-df3ccd80-c74b-11ea-9304-3daf169b19c6.png)
