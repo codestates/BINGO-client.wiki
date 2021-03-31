@@ -1,6 +1,7 @@
 # Wireframe
 ## 메인페이지, 테스트페이지
 ![WireFrame_01](https://ifh.cc/g/1H7esy.png)
+## 리스트페이지, 콘텐츠페이지
 ![WireFrame_02](https://user-images.githubusercontent.com/58412533/87508781-18713100-c6ab-11ea-92d6-bdfd722cd660.png)
 ![WireFrame_03](https://user-images.githubusercontent.com/58412533/87508782-1909c780-c6ab-11ea-9f31-54ae60745437.png)
 ![WireFrame_04](https://user-images.githubusercontent.com/58412533/87508784-19a25e00-c6ab-11ea-84ee-0e676dce374d.png)
