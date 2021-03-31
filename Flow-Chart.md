@@ -1,6 +1,6 @@
 # Flowchart
 ### Client-Side flow chart[STATIC]
-![MemoryLogFlowChart](https://user-images.githubusercontent.com/48914716/89758476-db218700-db22-11ea-8b05-f70dbc37b59d.png)
+![BINGOFlowChart](https://ifh.cc/g/nZZ0kH.jpg)
 
 ### Client-Side Storyboard flow chart[DYNAMIC]
 ![ezgif com-resize](https://user-images.githubusercontent.com/48914716/89759821-fcd03d80-db25-11ea-9ae0-4551a06b0607.gif)
