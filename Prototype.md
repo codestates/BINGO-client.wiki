@@ -1,5 +1,5 @@
 # Prototype
-![1딘계](https://user-images.githubusercontent.com/62509525/87497628-e5ba3f00-c690-11ea-864d-59d830230b05.jpg)
+![mainPage](https://ifh.cc/g/f61e8m.png)
 ![2단계](https://user-images.githubusercontent.com/62509525/87503533-76981700-c69f-11ea-94a2-c21025cd117c.jpg)
 ![3단계](https://user-images.githubusercontent.com/62509525/87503571-90395e80-c69f-11ea-9716-d9e7be2aa651.jpg)
 ![4단계](https://user-images.githubusercontent.com/62509525/87503601-9fb8a780-c69f-11ea-9a45-e45fc165df19.jpg)
