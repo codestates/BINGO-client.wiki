@@ -6,5 +6,5 @@
 ## 마이페이지, 결제페이지
 ![WireFrame_03](https://ifh.cc/g/uwF6fL.png)
 ## 로그인페이지
-![WireFrame_03](https://ifh.cc/g/tWjn4i.png)
+![WireFrame_03](https://ifh.cc/g/8V63dT.png)
 
