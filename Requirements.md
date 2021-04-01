@@ -17,9 +17,9 @@
     <li>기부 원그래프</li>
   </ul>
   <div><strong>결제페이지</strong></div>
- 
+ <ul>
     <li>후원 드레그</li>
- 
+ </ul>
 
  <div><strong>검색</strong></div>
 <br>
