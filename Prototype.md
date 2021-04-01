@@ -13,5 +13,6 @@ https://www.figma.com/file/ixwe2dNkJ0hyJLgwd09Tdf/Untitled?node-id=0%3A1
 ![contentPage](https://ifh.cc/g/Fvxl5s.jpg)
 ## 마이페이지
 ![myPage](https://ifh.cc/g/nUepNx.jpg)
-![]()
+## 후원결제페이지
+![patPage](https://ifh.cc/g/itfPY0.png)
 ![]()
