@@ -1,2 +1,3 @@
 # DB Schema
-![memorylog_db_dschema](https://user-images.githubusercontent.com/58412533/89765812-052e7580-db32-11ea-92b8-89a8f325e74c.png)
+https://dbdiagram.io/d/6065470decb54e10c33e3a74
+![BINGO 스키마](https://user-images.githubusercontent.com/70836357/113247337-ca15c800-92f5-11eb-93d0-89f139eae1be.png)
