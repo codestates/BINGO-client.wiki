@@ -37,7 +37,7 @@
     <li>User Setting
       <ul>
         <li>프로필 사진</li>
-        <li>비밀번호 변경, 회원정보 변경/li>
+        <li>비밀번호 변경, 회원정보 변경</li>
       </ul>
     </li>
   </ul>
