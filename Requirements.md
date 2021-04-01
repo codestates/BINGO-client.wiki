@@ -21,6 +21,7 @@
     <li>후원 드레그</li>
   </ul>
  <div><strong>검색</strong></div>
+
 <div><strong>시민단체카드</strong></div>
   <ul>
     <li>관련기사 띄워주기</li>
