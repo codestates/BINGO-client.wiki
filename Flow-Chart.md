@@ -1,6 +1,6 @@
 # Flowchart
 ### Client-Side flow chart[STATIC]
-![BINGOFlowChart](https://ifh.cc/g/nZZ0kH.jpg)
+![BINGOFlowChart](https://ifh.cc/g/2Z2tZu.jpg)
 
 ### Client-Side Storyboard flow chart[DYNAMIC]
 ![ezgif com-resize]()
