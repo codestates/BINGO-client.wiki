@@ -18,7 +18,7 @@
   </ul>
   <div><strong>결제페이지</strong></div>
  <ul>
-    <li>후원 드레그</li>
+    <li>후원 드래그앤드롭</li>
  </ul>
 
  <div><strong>검색</strong></div>
@@ -36,12 +36,12 @@
 <div>
   <div><strong>Features</strong></div>
   <ul>
-    <li>회후원지갑 (결제)</li>
+    <li>후원지갑 (결제)</li>
     <li>익명기부</li>
     <li>User Setting
       <ul>
         <li>프로필 사진</li>
-        <li>비밀번호 변경, 회원정보 변경</li>
+        <li>회원정보 변경</li>
       </ul>
     </li>
   </ul>
@@ -51,7 +51,7 @@
 <div>
   <div><strong>Features<strong></div>
   <ul>
-   <li>솬심등록 뉴스기사, 새로운 일이 생기면 알림</li>
+   <li>관심등록 뉴스기사, 새로운 일이 생기면 알림</li>
    <li>후원알림 기능</li>
   </ul>
 </div>
