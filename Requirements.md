@@ -1,14 +1,28 @@
 # 프로젝트 요구사항
 
 ### Bare minimum requirements
-***하기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 구현 될 예정입니다:***
 <div>
-  <div><strong>Features</strong></div>
+  <div><strong>메인페이지</strong></div>
   <ul>
-    <li>Camera 기능</li>
-    <li>사진에 노트 작성</li>
-    <li>찍은 사진 유저의 스토리보드에 올리는거</li>
-    <li>로그인 기능 (회원가입, 로그인, 로그아웃)</li>
+    <li>애니메이션 효과</li>
+    <li>타입 조희</li>
+    <li>소셜로그인</li>
+    <li>로딩 시 뜨는 이미지</li>
+  </ul>
+  <div><strong>마이페이지</strong></div>
+  <ul>
+    <li>(나는~ 어떤 사람입니다)</li>
+    <li>레벨</li>
+  </ul>
+  <div><strong>결제페이지</strong></div>
+  <ul>
+    <li>후원 드레그</li>
+  </ul>
+ <div><strong>검색</strong></div>
+<div><strong>시민단체카드</strong></div>
+  <ul>
+    <li>관련기사 띄워주기</li>
+    <li>단체에 대한 정보</li>
   </ul>
 </div>
 
@@ -18,13 +32,12 @@
 <div>
   <div><strong>Features</strong></div>
   <ul>
-    <li>지도에 마킹 (사진 위치에 따라 표시해주는 기능)</li>
-    <li>친구 추가 / 삭제 기능</li>
-    <li>친구 스토리보드 보기</li>
+    <li>회후원지갑 (결제)</li>
+    <li>익명기부</li>
     <li>User Setting
       <ul>
         <li>프로필 사진</li>
-        <li>다크 모드</li>
+        <li>비밀번호 변경, 회원정보 변경/li>
       </ul>
     </li>
   </ul>
@@ -34,13 +47,7 @@
 <div>
   <div><strong>Features<strong></div>
   <ul>
-   <li>
-    여행지 추천
-     <ul>
-       <li>약 두가지 장소 50km 이내</li>
-     </ul>
-   </li>
-    <li>자동 다크모드</li>
-    <li>음성 녹음 기능</li>
+   <li>솬심등록 뉴스기사, 새로운 일이 생기면 알림</li>
+   <li>후원알림 기능</li>
   </ul>
 </div>
