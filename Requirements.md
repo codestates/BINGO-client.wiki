@@ -13,6 +13,8 @@
   <ul>
     <li>(나는~ 어떤 사람입니다)</li>
     <li>레벨</li>
+    <li>그래프</li>
+    <li>기부 원그래프</li>
   </ul>
   <div><strong>결제페이지</strong></div>
   <ul>
