@@ -11,6 +11,7 @@ https://www.figma.com/file/ixwe2dNkJ0hyJLgwd09Tdf/Untitled?node-id=0%3A1
 ![listPage](https://ifh.cc/g/glOAoD.png)
 ## 컨텐츠페이지
 ![contentPage](https://ifh.cc/g/Fvxl5s.jpg)
-![]()
+## 마이페이지
+![myPage](https://ifh.cc/g/nUepNx.jpg)
 ![]()
 ![]()
