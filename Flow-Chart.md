@@ -1,4 +1,4 @@
 # Flowchart
 [Move to biNGO ](https://miro.com/app/board/o9J_lMAL-G8=/)
 ### Client-Side flow chart[STATIC]
-![BINGOFlowChart](https://ifh.cc/g/2Z2tZu.jpg)
+![BINGOFlowChart](https://ifh.cc/g/6Zv33s.png)
