@@ -3,7 +3,7 @@
 # 프로젝트 소개:
 
 ## LOGO
-(제작 중)
+![](https://ifh.cc/g/LypO4l.png)
 
 ## About
 
