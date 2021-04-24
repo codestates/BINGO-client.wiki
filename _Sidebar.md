@@ -13,5 +13,3 @@
   - [FlowChart](https://github.com/codestates/BINGO-client/wiki/Flow-Chart)
 
 - [기술 레퍼런스](https://github.com/codestates/BINGO-client/wiki/References)
-
-- [SideBar Guide Reference](https://github.com/codestates/BINGO-client/wiki/SideBar-,-Guide-Reference)
