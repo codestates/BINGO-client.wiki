@@ -51,7 +51,7 @@
 </details>
 </details><details>
   <summary>콘텐트페이지 후원하기</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89762193-e7114700-db2a-11ea-8037-987ad7ce1e05.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116038422-62f4f480-a6a4-11eb-9345-84998e4a1346.gif" />
 </details>
 </details><details>
   <summary>마이페이지 정기후원해지</summary>
