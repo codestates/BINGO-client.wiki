@@ -62,8 +62,12 @@
   <img src="https://user-images.githubusercontent.com/46562138/89762354-36577780-db2b-11ea-9fdc-7d06a6f0fad4.gif" />
 </details>
 <details>
-  <summary>마이페이지 그래프</summary>
+  <summary>마이페이지 원그래프</summary>
   <img src="https://user-images.githubusercontent.com/69297889/116037840-9f742080-a6a3-11eb-9c3a-c4890a60c5a5.gif" />
+</details>
+<details>
+  <summary>마이페이지 막대그래프</summary>
+  <img src="https://user-images.githubusercontent.com/69297889/116037976-cdf1fb80-a6a3-11eb-8ec7-ef0c3cc56f97.gif" />
 </details>
 </details><details>
   <summary>마이페이지 로그아웃</summary>
