@@ -63,7 +63,7 @@
 </details>
 </details><details>
   <summary>마이페이지 개인정보수정</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89762354-36577780-db2b-11ea-9fdc-7d06a6f0fad4.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116039193-6472ec80-a6a5-11eb-8c60-bef9629590e8.gif" />
 </details>
 <details>
   <summary>마이페이지 원그래프</summary>
