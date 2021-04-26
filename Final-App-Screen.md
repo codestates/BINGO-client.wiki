@@ -40,10 +40,10 @@
 </details>
 <details>
   <summary>콘테트 페이지 뉴스이동</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89760933-50dc2180-db28-11ea-903c-40808327e170.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116040599-2ecf0300-a6a7-11eb-9946-c7f8b57f7458.gif" />
 </details><details>
   <summary>콘텐트 페이지 유튜브재생</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89761969-7833ee00-db2a-11ea-909c-81b96b192d12.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116040491-0f37da80-a6a7-11eb-89fe-0ef02e6a5d45.gif" />
 </details>
 </details><details>
   <summary>콘텐트페이지 관심목록추가</summary>
