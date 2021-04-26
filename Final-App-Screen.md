@@ -36,7 +36,7 @@
 </details>
 <details>
   <summary>콘텐트 페이지 로고클릭시 홈페이지이동</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89760445-5b49eb80-db27-11ea-93ab-2a86912ee464.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116041479-34791880-a6a8-11eb-981d-72e950eb6690.gif" />
 </details>
 <details>
   <summary>콘테트 페이지 뉴스이동</summary>
