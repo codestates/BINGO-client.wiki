@@ -8,7 +8,11 @@
 </details>
 <details>
   <summary>가이드에서리스트</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89759901-212c1a00-db26-11ea-851a-b7b241db3e15.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116036730-18727880-a6a2-11eb-95e7-db18f09108a1.gif" />
+</details>
+<details>
+  <summary>가이드에서테스트</summary>
+  <img src="https://user-images.githubusercontent.com/69297889/116036981-7010e400-a6a2-11eb-8647-7892e99804af.gif" />
 </details>
 <details>
   <summary>소셜로그인</summary>
