@@ -47,7 +47,7 @@
 </details>
 </details><details>
   <summary>콘텐트페이지 관심목록추가</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89761718-ffcd2d00-db29-11ea-97f3-ae9379482e15.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116038964-165de900-a6a5-11eb-844e-7fc0a688e3df.gif" />
 </details>
 </details><details>
   <summary>콘텐트페이지 후원하기</summary>
@@ -56,10 +56,6 @@
 </details><details>
   <summary>마이페이지 정기후원해지</summary>
   <img src="https://user-images.githubusercontent.com/69297889/116038510-7e5fff80-a6a4-11eb-8575-60a70c898f5d.gif" />
-</details>
-<details>
-  <summary>관심단체추가</summary>
-  <img src="https://user-images.githubusercontent.com/69297889/116038964-165de900-a6a5-11eb-844e-7fc0a688e3df.gif" />
 </details>
 </details><details>
   <summary>마이페이지 개인정보수정</summary>
