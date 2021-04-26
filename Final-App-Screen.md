@@ -61,6 +61,10 @@
   <summary>마이페이지 개인정보수정</summary>
   <img src="https://user-images.githubusercontent.com/46562138/89762354-36577780-db2b-11ea-9fdc-7d06a6f0fad4.gif" />
 </details>
+<details>
+  <summary>마이페이지 그래프</summary>
+  <img src="https://user-images.githubusercontent.com/69297889/116037840-9f742080-a6a3-11eb-9c3a-c4890a60c5a5.gif" />
+</details>
 </details><details>
   <summary>마이페이지 로그아웃</summary>
   <img src="https://user-images.githubusercontent.com/46562138/89762444-6bfc6080-db2b-11ea-97be-eb0dd66a1f51.gif" />
