@@ -79,6 +79,6 @@
 </details>
 </details><details>
   <summary>결제페이지 결제시 응원메세지 작성</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89762630-c39acc00-db2b-11ea-9027-c9b669fe37c9.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116038211-1c9f9580-a6a4-11eb-80e2-38b9b62fd79b.gif" />
 </details>
 </details>
