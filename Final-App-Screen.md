@@ -55,7 +55,7 @@
 </details>
 </details><details>
   <summary>마이페이지 정기후원해지</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89762258-0c05ba00-db2b-11ea-8b54-d6a8d0f5b44a.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116038510-7e5fff80-a6a4-11eb-8575-60a70c898f5d.gif" />
 </details>
 </details><details>
   <summary>마이페이지 개인정보수정</summary>
@@ -75,7 +75,7 @@
 </details>
 </details><details>
   <summary>결제페이지 드래그앤드롭</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89762571-a82fc100-db2b-11ea-83d7-96c99c25d7d9.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116038571-95065680-a6a4-11eb-89b2-962d7e01adea.gif" />
 </details>
 </details><details>
   <summary>결제페이지 결제시 응원메세지 작성</summary>
