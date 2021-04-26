@@ -57,6 +57,10 @@
   <summary>마이페이지 정기후원해지</summary>
   <img src="https://user-images.githubusercontent.com/69297889/116038510-7e5fff80-a6a4-11eb-8575-60a70c898f5d.gif" />
 </details>
+<details>
+  <summary>관심단체추가</summary>
+  <img src="https://user-images.githubusercontent.com/69297889/116038964-165de900-a6a5-11eb-844e-7fc0a688e3df.gif" />
+</details>
 </details><details>
   <summary>마이페이지 개인정보수정</summary>
   <img src="https://user-images.githubusercontent.com/46562138/89762354-36577780-db2b-11ea-9fdc-7d06a6f0fad4.gif" />
