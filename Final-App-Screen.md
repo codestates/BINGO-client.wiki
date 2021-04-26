@@ -28,7 +28,7 @@
 </details>
 <details>
   <summary>리스트페이지 분야별클릭</summary>
-  <img src="https://user-images.githubusercontent.com/69297889/116037476-1e1c8e00-a6a3-11eb-8d4d-c64249cce05c.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116039896-48237f80-a6a6-11eb-893e-3107299136a3.gif" />
 </details>
 <details>
   <summary>리스트페이지 검색</summary>
