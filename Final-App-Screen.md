@@ -4,7 +4,11 @@
 </br>
 <details>
   <summary>반응형 스크롤</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89759663-9fd48780-db25-11ea-9f7f-8977f8988669.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116036730-18727880-a6a2-11eb-95e7-db18f09108a1.gif" />
+</details>
+<details>
+  <summary>가이드에서리스트</summary>
+  <img src="https://user-images.githubusercontent.com/46562138/89759901-212c1a00-db26-11ea-851a-b7b241db3e15.gif" />
 </details>
 <details>
   <summary>소셜로그인</summary>
