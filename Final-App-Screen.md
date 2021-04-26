@@ -32,7 +32,7 @@
 </details>
 <details>
   <summary>리스트페이지 검색</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89760445-5b49eb80-db27-11ea-93ab-2a86912ee464.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116040390-f0394880-a6a6-11eb-95ab-9676934aab53.gif" />
 </details>
 <details>
   <summary>콘텐트 페이지 로고클릭시 홈페이지이동</summary>
