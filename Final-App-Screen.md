@@ -20,11 +20,11 @@
 </details>
 <details>
   <summary>비회원시작</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89760071-8a139200-db26-11ea-8563-347f236199d7.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116037250-cb42d680-a6a2-11eb-86d3-1c7571c3ea19.gif" />
 </details>
 <details>
   <summary>테스트페이지테스트</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89760154-b7604000-db26-11ea-85ea-cf0ba5db6b6d.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116037329-e57cb480-a6a2-11eb-934b-6f38865fd6c0.gif" />
 </details>
 <details>
   <summary>리스트페이지 분야별클릭</summary>
