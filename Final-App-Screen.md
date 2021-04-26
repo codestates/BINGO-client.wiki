@@ -75,7 +75,7 @@
 </details>
 </details><details>
   <summary>마이페이지 로그아웃</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89762444-6bfc6080-db2b-11ea-97be-eb0dd66a1f51.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116039248-79e81680-a6a5-11eb-8851-d937cc84a8d7.gif" />
 </details>
 </details><details>
   <summary>결제페이지 드래그앤드롭</summary>
