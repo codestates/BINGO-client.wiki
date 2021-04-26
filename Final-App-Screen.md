@@ -16,7 +16,7 @@
 </details>
 <details>
   <summary>소셜로그인</summary>
-  <img src="https://user-images.githubusercontent.com/46562138/89759901-212c1a00-db26-11ea-851a-b7b241db3e15.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116038090-f4b03200-a6a3-11eb-888f-48b3502edf90.gif" />
 </details>
 <details>
   <summary>비회원시작</summary>
