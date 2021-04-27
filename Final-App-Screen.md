@@ -4,7 +4,7 @@
 </br>
 <details>
   <summary>반응형 스크롤</summary>
-  <img src="https://user-images.githubusercontent.com/69297889/116036730-18727880-a6a2-11eb-95e7-db18f09108a1.gif" />
+  <img src="https://user-images.githubusercontent.com/69297889/116172576-f9c5bd80-a745-11eb-96c1-8e4450d02b3a.gif" />
 </details>
 <details>
   <summary>가이드에서리스트</summary>
@@ -39,7 +39,7 @@
   <img src="https://user-images.githubusercontent.com/69297889/116041479-34791880-a6a8-11eb-981d-72e950eb6690.gif" />
 </details>
 <details>
-  <summary>콘테트 페이지 뉴스이동</summary>
+  <summary>콘텐트 페이지 뉴스이동</summary>
   <img src="https://user-images.githubusercontent.com/69297889/116040599-2ecf0300-a6a7-11eb-9946-c7f8b57f7458.gif" />
 </details><details>
   <summary>콘텐트 페이지 유튜브재생</summary>
